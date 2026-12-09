@@ -10,4 +10,4 @@ You can download the latest official APK directly from the **[Releases Section](
 - 👥 **Group Chat Squad & Shared Alarms** (Wake up together)
 - 🧩 **Wake-up Missions**: Shake, Smile detection, Barcode scan & Math puzzles
 - 📚 **Study Mode & Pomodoro**: Focus timers and ambient sounds
-- ⚡ **Optimized APK**: 82 MB lightweight package
+- ⚡ **Optimized APK**: 86.8 MB lightweight package
